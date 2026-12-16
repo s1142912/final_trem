@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九路圍棋 1142912 FinalTerm</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>九路圍棋 1142912 FinalTerm</h1>
+<p class="sub">9×9 圍棋・黑先白後・中國規則數子（貼目 7 子）</p>
+<div class="wrap">
+<canvas id="cv" width="1080" height="1080" aria-label="九路圍棋棋盤"></canvas>
+<div class="side">
+<p class="status" id="st"></p>
+<div class="row"><span>黑提子</span><b id="c1">0</b></div>
+<div class="row"><span>白提子</span><b id="c2">0</b></div>
+<div class="row"><span>手數</span><b id="mv">0</b></div>
+<div class="btns">
+<select id="mode" class="full" aria-label="對戰模式"><option value="1">對電腦（你執黑）</option><option value="2">雙人對弈</option></select>
+<button id="pass">虛手</button>
+<button id="undo">悔棋</button>
+<button id="resign">認輸</button>
+<button id="new">重新開始</button>
+<button id="bgm">背景音樂：關</button>
+<button id="sfx" class="on">音效：開</button>
+</div>
+<p class="rule">規則：無氣的棋子被提走；禁止自殺（除非能提子）；禁止立即回提（打劫）；雙方連續虛手則終局數子。</p>
+</div>
+</div>
+<div class="modal" id="modal" hidden role="alertdialog" aria-labelledby="mT"><div class="box"><h2 id="mT">已無可下之處</h2><p id="mTxt"></p><div class="btns"><button id="mResign" class="on">認輸</button><button id="mPass">虛手</button><button id="mClose" class="full">關閉</button></div></div></div>
+<script src="script.js"></script>
+</body>
+</html>
